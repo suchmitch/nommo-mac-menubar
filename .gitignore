@@ -1,0 +1,3 @@
+# Build output (recreate with ./build.sh)
+*.app/
+.DS_Store
